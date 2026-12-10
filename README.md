@@ -49,6 +49,26 @@ simulation/
 
 The design was functionally verified using Cadence Xcelium/SimVision.
 
+## Simulation and Implementation Results
+
+### 1. Cadence Simulation Results
+Waveform screenshots showing the simulation results of the designed circuit.
+
+### 2. Genus Synthesis Results
+Screenshots showing the synthesis results obtained using Cadence Genus.
+
+### 3. Physical Design Results
+Screenshots showing the physical design implementation and layout results.
+
+### 4. Project Block Diagram
+Refer to the diagrams folder for the original project block diagram.
+
+## Project Documentation
+The complete project report is available in the docs folder.
+
+## Source Code
+Verilog HDL source files and testbenches are available in the src folder.
+
 The simulation observes the clock, reset, LFSR output, decoded binary output, and ripple signal.
 
 ### Simulation Waveform
